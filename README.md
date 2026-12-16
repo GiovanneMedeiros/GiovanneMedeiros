@@ -12,4 +12,4 @@ Desenvolvedor Full Stack júnior · Ciência da Computação (formando em dez/20
 
 ### Contato
 
-[LinkedIn](https://linkedin.com/in/giovanne-medeiros) · [Portfólio](https://giovannemedeiros.github.io/Meu-portfolio/) · giovannemedeiros93@gmail.com
+[LinkedIn](https://linkedin.com/in/giovanne-medeiros) · [Portfólio](https://giovannemedeiros.github.io/Meu-portfolio/) · giovannemedeiros20@gmail.com
