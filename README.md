@@ -2,7 +2,7 @@
 
 Desenvolvedor Full Stack júnior · Ciência da Computação (formando em dez/2026) · Viamão/RS, remoto ou híbrido
 
-**Stack:** React, TypeScript, JavaScript, Node.js, PostgreSQL, Supabase, Docker, Git
+**Stack:** React, TypeScript, JavaScript, Node.js, Python, PostgreSQL, Supabase, Docker, Git
 
 ### Projetos
 
